@@ -1,0 +1,97 @@
+/* Animation keyframes */
+@keyframes fadeInSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.admin-container {
+  max-width: 1200px auto;
+  margin: 1px auto;
+  padding: 30px;
+  background: radial-gradient(circle, #37e4db, #23ff1c);
+  border-radius: px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+  background-image: url('/public/home.jpg'); 
+  animation: fadeInSlideUp 0.8s ease-out;
+}
+
+.admin-container h1 {
+  text-align: center;
+  color: hsl(290, 100%, 75%);
+  margin-bottom: 30px;
+  animation: fadeInSlideUp 1s ease-out;
+  background-color: #117c8a;
+  border-radius: 10px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  animation: fadeInSlideUp 1.2s ease-out;
+}
+
+.admin-table thead {
+  background: #363434;
+  color: #00d9ff;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px 15px;
+  border: 1px solid black;
+  text-align: left;
+}
+
+.admin-table tbody tr {
+  background: #9de6df;
+  transition: 0.2s ease-in-out, transform 0.3s ease;
+}
+
+.admin-table tbody tr:hover {
+  background: #ddcce2;
+  transform: scale(1.01);
+}
+
+.status {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.status.pending {
+  background: #f6ad55;
+  color: #7b341e;
+}
+
+.status.collected {
+  background: #48bb78;
+  color: #1c4532;
+}
+
+.admin-table select {
+  padding: 6px;
+  border: 1px solid #cbd5e0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}

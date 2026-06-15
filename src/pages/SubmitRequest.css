@@ -1,0 +1,96 @@
+.submit-container{
+  max-width: 700px auto;
+  margin: 0% auto;
+  padding: 30px ;
+  background: radial-gradient(circle, #dee4de, #1df300);
+  border-radius: px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: left;
+  font-family: Arial, sans-serif;
+  background-image: url('/public/home.jpeg');
+  animation: fadeInSlideUp 2s ease-out; 
+}
+.submit-request-container {
+  max-width: 700px;
+  margin: 0px auto;
+  padding: 30px;
+  background: #0dddc1;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: left;
+  font-family: Arial, sans-serif;
+  
+}
+
+.submit-request-container h1 {
+  text-align: center;
+  border-radius: 10px;
+  
+}
+
+.submit-request-container p {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #012157;
+}
+
+.request-form label {
+  animation: fadeInSlideUp 2s ease-out;
+  display: block;
+  margin-bottom: 15px;
+  color: black;
+  font-weight: bold;
+}
+
+.request-form input,
+.request-form textarea,
+.request-form select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 5px;
+  border: 1px solid #002f61;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #b5eff3;
+  
+}
+
+.request-form button {
+  display: block;
+  width: 100%;
+  background-color: hsl(120, 100%, 49%);
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 12px 0;
+  margin-top: 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.request-form button:hover {
+  background-color: #ff0000;
+}
+.hSub{
+  animation: fadeInSlideUp 2s ease-out;
+  text-align: center;
+  padding: 10px;
+  background: linear-gradient(to bottom, hsl(180, 1%, 57%), hsl(177, 100%, 50%));
+  font-family: Arial, sans-serif;
+  font-size: 35px;
+  font-style: oblique;
+  color: hsl(0, 100%, 100%);
+}
+.p1{
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+}
+.submit-footer{
+  color:white;
+  text-align: center;
+  padding: 10px;
+  background: linear-gradient(to bottom, hsl(120, 88%, 19%), lch(0.82% 0 296.81));
+  font-family: Arial, sans-serif;
+}
